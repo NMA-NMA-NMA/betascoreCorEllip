@@ -1,0 +1,38 @@
+Package: betascoreCorEllip
+Type: Package
+Title: Robust Rao's Score Tests on Correlation Matrices under Elliptical Distributions
+Version: 0.1.0
+Authors@R: c(person(given = "Nirian", family = "Martin",
+                    role = c("aut", "cre"), email = "nimartin@ucm.es"),
+             person(given = "J. Miguel", family = "Marin", role = "aut"))
+Description: Rao's beta-score tests on the correlation matrix, built on the
+    restricted minimum density power divergence estimators of the
+    multivariate normal model, corrected so that they keep their asymptotic
+    size over the whole family of elliptical distributions. Four hypotheses
+    are covered, a specified correlation matrix, an equicorrelation with a
+    fixed common coefficient, complete uncorrelatedness and an
+    equicorrelation with an unknown common coefficient. The tuning parameter
+    beta >= 0 balances robustness and efficiency, the value beta = 0 giving
+    the classical Rao's score tests. The test-statistic is divided by an
+    estimate of the factor of its distribution under the null hypothesis,
+    based on cross moments of the standardized observations; for complete
+    uncorrelatedness the corrected test is also valid for independent,
+    identically distributed and symmetric components. The package gives the
+    two scalars that govern the tests at an elliptical distribution, the
+    constant of Tyler (1983) <doi:10.1093/biomet/70.2.411>, which governs
+    their efficiency, and the factor that governs their size, for the
+    multivariate normal, t and power exponential distributions, and the test
+    of equicorrelation based on Kendall's rank correlations of Perreault,
+    Neslehova and Duchesne (2023) <doi:10.1080/01621459.2022.2096619> for
+    comparison. It extends the package 'betascoreCor' of Martin and Almaraz
+    (2026) <doi:10.48550/arXiv.2012.14238>, and the methods are described in
+    Martin and Marin (2026).
+License: GPL-3
+Encoding: UTF-8
+Depends: R (>= 4.0.0)
+Imports: stats, graphics, utils
+Suggests: testthat (>= 3.0.0), HSAUR2
+URL: https://github.com/NMA-NMA-NMA/betascoreCorEllip
+BugReports: https://github.com/NMA-NMA-NMA/betascoreCorEllip/issues
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.1

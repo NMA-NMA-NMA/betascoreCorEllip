@@ -1,0 +1,22 @@
+bibentry(
+  bibtype = "Misc",
+  key     = "martin2026raocorellip",
+  title   = "Robust Rao's score tests on correlation matrices under elliptical distributions",
+  author  = c(person(given = "Nirian", family = "Martin"),
+              person(given = "J. Miguel", family = "Marin")),
+  year    = "2026",
+  note    = "Manuscript",
+  header  = "To cite betascoreCorEllip in publications use:"
+)
+
+bibentry(
+  bibtype = "Misc",
+  key     = "martin2026raocor",
+  title   = "Rao's score tests on correlation matrices",
+  author  = c(person(given = "Nirian", family = "Martin"),
+              person(given = "Elena", family = "Almaraz")),
+  year    = "2026",
+  note    = "arXiv:2012.14238",
+  doi     = "10.48550/arXiv.2012.14238",
+  url     = "https://arxiv.org/abs/2012.14238"
+)
