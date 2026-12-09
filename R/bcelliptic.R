@@ -48,8 +48,9 @@
 #'   attribute \code{"n.beta"}.
 #'
 #' @references
-#' Martin, N. and Marin, J. M. Robust Rao's score tests on correlation matrices
-#' under elliptical distributions. Manuscript.
+#' Martin, N. and Marin, J. M. (2026). Robust Rao's score tests on correlation
+#' matrices under elliptical distributions. arXiv:2612.12504v1.
+#' \url{https://arxiv.org/abs/2612.12504v1}
 #'
 #' Tyler, D. E. (1983). Robustness and efficiency properties of scatter
 #' matrices. \emph{Biometrika} 70, 411-420.
@@ -107,8 +108,9 @@ bctau <- function(x, fit, type = c("pairs", "radial")) {
 #' @return The estimate of \eqn{\sigma_1(\beta,g)/\sigma_1(\beta,\phi)}.
 #'
 #' @references
-#' Martin, N. and Marin, J. M. Robust Rao's score tests on correlation matrices
-#' under elliptical distributions. Manuscript.
+#' Martin, N. and Marin, J. M. (2026). Robust Rao's score tests on correlation
+#' matrices under elliptical distributions. arXiv:2612.12504v1.
+#' \url{https://arxiv.org/abs/2612.12504v1}
 #'
 #' Tyler, D. E. (1983). Robustness and efficiency properties of scatter
 #' matrices. \emph{Biometrika} 70, 411-420.

@@ -41,8 +41,9 @@ bcsigma1(x, f)
 bctau(x, f)
 }
 \references{
-Martin, N. and Marin, J. M. Robust Rao's score tests on correlation matrices
-under elliptical distributions. Manuscript.
+Martin, N. and Marin, J. M. (2026). Robust Rao's score tests on correlation
+matrices under elliptical distributions. arXiv:2612.12504v1.
+\url{https://arxiv.org/abs/2612.12504v1}
 
 Tyler, D. E. (1983). Robustness and efficiency properties of scatter
 matrices. \emph{Biometrika} 70, 411-420.

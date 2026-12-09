@@ -118,9 +118,10 @@ if (requireNamespace("HSAUR2", quietly = TRUE)) {
 }
 }
 \references{
-Martin, N. and Almaraz, E. Rao's score tests on correlation matrices.
-arXiv:2012.14238. \doi{10.48550/arXiv.2012.14238}
+Martin, N. and Almaraz, E. (2026). Rao's score tests on correlation matrices.
+arXiv:2012.14238v3. \url{https://arxiv.org/abs/2012.14238v3}
 
-Martin, N. and Marin, J. M. Robust Rao's score tests on correlation matrices
-under elliptical distributions. Manuscript.
+Martin, N. and Marin, J. M. (2026). Robust Rao's score tests on correlation
+matrices under elliptical distributions. arXiv:2612.12504v1.
+\url{https://arxiv.org/abs/2612.12504v1}
 }

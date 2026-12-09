@@ -5,7 +5,9 @@ bibentry(
   author  = c(person(given = "Nirian", family = "Martin"),
               person(given = "J. Miguel", family = "Marin")),
   year    = "2026",
-  note    = "Manuscript",
+  note    = "arXiv:2612.12504v1",
+  doi     = "10.48550/arXiv.2612.12504",
+  url     = "https://arxiv.org/abs/2612.12504v1",
   header  = "To cite betascoreCorEllip in publications use:"
 )
 
@@ -16,7 +18,7 @@ bibentry(
   author  = c(person(given = "Nirian", family = "Martin"),
               person(given = "Elena", family = "Almaraz")),
   year    = "2026",
-  note    = "arXiv:2012.14238",
+  note    = "arXiv:2012.14238v3",
   doi     = "10.48550/arXiv.2012.14238",
-  url     = "https://arxiv.org/abs/2012.14238"
+  url     = "https://arxiv.org/abs/2012.14238v3"
 )

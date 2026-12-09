@@ -42,7 +42,8 @@ bcelliptic(0.3, 3, "t", df = 5)   # sigma1 and tau at the t distribution
 ## References
 
 Martin, N. and Marin, J. M. (2026). Robust Rao's score tests on correlation
-matrices under elliptical distributions. Manuscript.
+matrices under elliptical distributions. arXiv:2612.12504v1.
+<https://arxiv.org/abs/2612.12504v1>
 
 Martin, N. and Almaraz, E. (2026). Rao's score tests on correlation matrices.
-arXiv:2012.14238.
+arXiv:2012.14238v3. <https://arxiv.org/abs/2012.14238v3>

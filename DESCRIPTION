@@ -1,7 +1,7 @@
 Package: betascoreCorEllip
 Type: Package
 Title: Robust Rao's Score Tests on Correlation Matrices under Elliptical Distributions
-Version: 0.1.0
+Version: 0.1.1
 Authors@R: c(person(given = "Nirian", family = "Martin",
                     role = c("aut", "cre"), email = "nimartin@ucm.es"),
              person(given = "J. Miguel", family = "Marin", role = "aut"))
@@ -25,8 +25,9 @@ Description: Rao's beta-score tests on the correlation matrix, built on the
     of equicorrelation based on Kendall's rank correlations of Perreault,
     Neslehova and Duchesne (2023) <doi:10.1080/01621459.2022.2096619> for
     comparison. It extends the package 'betascoreCor' of Martin and Almaraz
-    (2026) <doi:10.48550/arXiv.2012.14238>, and the methods are described in
-    Martin and Marin (2026).
+    (2026, arXiv:2012.14238v3) <doi:10.48550/arXiv.2012.14238>, and the methods
+    are described in Martin and Marin (2026, arXiv:2612.12504v1)
+    <doi:10.48550/arXiv.2612.12504>.
 License: GPL-3
 Encoding: UTF-8
 Depends: R (>= 4.0.0)

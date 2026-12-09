@@ -1,3 +1,11 @@
+# betascoreCorEllip 0.1.1
+
+* References completed with their arXiv identifiers and versions. The methods
+  are described in Martin and Marin (2026), arXiv:2612.12504v1,
+  <https://arxiv.org/abs/2612.12504v1>, and the package extends 'betascoreCor'
+  of Martin and Almaraz (2026), arXiv:2012.14238v3,
+  <https://arxiv.org/abs/2012.14238v3>. No change in the functions.
+
 # betascoreCorEllip 0.1.0
 
 * First version, the elliptical extension of 'betascoreCor' 0.1.0, to be merged
